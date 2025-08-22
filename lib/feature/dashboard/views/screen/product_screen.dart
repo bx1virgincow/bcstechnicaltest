@@ -54,6 +54,7 @@ class _ProductScreenState extends State<ProductScreen> {
                           return Container(
                             child: Card(
                               child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   // image
                                   Container(
@@ -65,7 +66,7 @@ class _ProductScreenState extends State<ProductScreen> {
                                       ),
                                     ),
                                     width: double.infinity,
-                                    height: 80,
+                                    height:90,
                                     child: Image.network(
                                       product.thumbnail,
                                       fit: BoxFit.cover,
@@ -74,8 +75,6 @@ class _ProductScreenState extends State<ProductScreen> {
 
                                   //itemname
                                   Text(product.title),
-
-                                  Expanded(child: SizedBox()),
                                   //Row
                                   Row(
                                     mainAxisAlignment:
